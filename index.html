@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071629">
+  <meta name="description" content="Celebra la llegada del Año Nuevo 2027 con juegos, buenos deseos y fuegos artificiales. Saludos de Dionel Alfaro 125 Oficial.">
+  <title>¡Feliz Año Nuevo 2027! | Dionel Alfaro 125 Oficial</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <canvas id="fireworks" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="#inicio">
+      <span class="brand-icon">✦</span>
+      <span>
+        <strong>DIONEL ALFARO</strong>
+        <small>125 OFICIAL</small>
+      </span>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú"
+      aria-expanded="false" aria-controls="mainNav">☰</button>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#inicio">Inicio</a>
+      <a href="#recuerdos">Despedida 2026</a>
+      <a href="#juegos">Juegos</a>
+      <a href="#deseos">Mis deseos</a>
+      <a href="#saludos-dionel">Saludos</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="inicio">
+      <div class="hero-content">
+        <p class="eyebrow">✨ UNA NUEVA HISTORIA ESTÁ POR COMENZAR ✨</p>
+        <h1>¡Feliz Año Nuevo <span>2027</span>!</h1>
+        <p class="hero-description">
+          Despidamos el año que se va con gratitud y recibamos el nuevo
+          con alegría, esperanza, amor y muchas bendiciones.
+        </p>
+
+        <div class="countdown-panel">
+          <p class="countdown-title" id="countdownTitle">
+            CUENTA REGRESIVA PARA EL 2027
+          </p>
+          <div class="countdown" aria-live="polite">
+            <div class="time-box">
+              <span id="days">000</span>
+              <small>Días</small>
+            </div>
+            <div class="time-box">
+              <span id="hours">00</span>
+              <small>Horas</small>
+            </div>
+            <div class="time-box">
+              <span id="minutes">00</span>
+              <small>Minutos</small>
+            </div>
+            <div class="time-box">
+              <span id="seconds">00</span>
+              <small>Segundos</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#juegos">🎉 ¡A celebrar!</a>
+          <button class="btn btn-outline" id="celebrateBtn">
+            🎆 Lanzar fuegos artificiales
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-decoration" aria-hidden="true">
+        <div class="year-number">2027</div>
+        <div class="star star-one">✦</div>
+        <div class="star star-two">✧</div>
+        <div class="star star-three">✦</div>
+        <div class="hero-orbit"></div>
+      </div>
+    </section>
+
+    <section class="section intro-section" id="recuerdos">
+      <div class="section-heading">
+        <p class="eyebrow">UN CICLO TERMINA, OTRO COMIENZA</p>
+        <h2>Gracias, <span>2026</span></h2>
+        <p>Un año de experiencias, aprendizajes y momentos inolvidables.</p>
+      </div>
+
+      <div class="card-grid three-columns">
+        <article class="info-card">
+          <div class="card-icon">💛</div>
+          <h3>Por lo vivido</h3>
+          <p>
+            Gracias por cada sonrisa, cada abrazo y cada recuerdo que
+            quedará guardado en nuestro corazón.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="card-icon">🌱</div>
+          <h3>Por lo aprendido</h3>
+          <p>
+            Cada dificultad nos dejó una enseñanza y cada paso nos ayudó
+            a crecer y a ser mejores personas.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <div class="card-icon">✨</div>
+          <h3>Por lo que vendrá</h3>
+          <p>
+            Abrimos las puertas al nuevo año con fe, ilusión, nuevos
+            proyectos y muchas ganas de salir adelante.
+          </p>
+        </article>
+      </div>
+
+      <div class="farewell-box">
+        <p class="farewell-label">NUESTRO MENSAJE DE DESPEDIDA</p>
+        <h3>¡Hasta siempre, 2026!</h3>
+        <p>
+          Nos quedamos con los buenos recuerdos, soltamos las tristezas
+          y nos preparamos para escribir una nueva historia.
+        </p>
+        <button class="btn btn-gold" id="farewellBtn">
+          💌 Leer mensaje de despedida
+        </button>
+        <p class="farewell-result" id="farewellResult" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section welcome-section" id="bienvenido">
+      <div class="welcome-content">
+        <p class="eyebrow">DOCE NUEVOS MESES, 365 NUEVAS OPORTUNIDADES</p>
+        <h2>¡Bienvenido, <span>2027</span>!</h2>
+        <p>
+          Que llegue lleno de salud, trabajo, unión familiar, amor,
+          prosperidad y bendiciones. Que cada hogar encuentre motivos
+          para sonreír y que ningún sueño se quede sin intentar.
+        </p>
+        <button class="btn btn-gold" id="toastBtn">
+          🥂 ¡Brindemos por el nuevo año!
+        </button>
+        <p id="toastMessage" class="toast-message" aria-live="polite"></p>
+      </div>
+      <div class="welcome-symbol" aria-hidden="true">🥂</div>
+    </section>
+
+    <section class="section games-section" id="juegos">
+      <div class="section-heading">
+        <p class="eyebrow">¡QUE COMIENCE LA DIVERSIÓN!</p>
+        <h2>Juegos de <span>Año Nuevo</span></h2>
+        <p>Elige una actividad y disfruta con amigos, familia y seres queridos.</p>
+      </div>
+
+      <div class="card-grid two-columns">
+        <article class="game-card">
+          <div class="game-icon">🎡</div>
+          <h3>Ruleta de retos</h3>
+          <p>¿Qué reto te tocará cumplir para comenzar el año con alegría?</p>
+          <div class="game-result" id="rouletteResult">
+            Presiona el botón para descubrir tu reto.
+          </div>
+          <button class="btn btn-gold full-width" id="rouletteBtn">
+            Girar la ruleta
+          </button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-icon">🧠</div>
+          <h3>Adivinanzas festivas</h3>
+          <p>Demuestra tu ingenio con una adivinanza de Año Nuevo.</p>
+          <div class="game-result" id="riddleQuestion">
+            ¿Qué llega cada año, pero nunca se queda para siempre?
+          </div>
+          <button class="btn btn-outline full-width" id="riddleAnswerBtn">
+            Ver respuesta
+          </button>
+          <button class="text-button" id="nextRiddleBtn">Otra adivinanza ↻</button>
+          <p class="small-result" id="riddleAnswer" aria-live="polite"></p>
+        </article>
+
+        <article class="game-card">
+          <div class="game-icon">💝</div>
+          <h3>Mensaje al azar</h3>
+          <p>Recibe una frase bonita para empezar el 2027 con optimismo.</p>
+          <div class="game-result" id="randomWish">
+            ¡Que nunca te falten razones para sonreír!
+          </div>
+          <button class="btn btn-gold full-width" id="randomWishBtn">
+            Dame otro mensaje
+          </button>
+        </article>
+
+        <article class="game-card">
+          <div class="game-icon">🏆</div>
+          <h3>Trivia de celebración</h3>
+          <p id="triviaQuestion">¿Cuántos meses tiene un año?</p>
+          <div class="trivia-options" id="triviaOptions">
+            <button class="trivia-option" data-answer="10">10 meses</button>
+            <button class="trivia-option" data-answer="12">12 meses</button>
+            <button class="trivia-option" data-answer="15">15 meses</button>
+          </div>
+          <p class="small-result" id="triviaResult" aria-live="polite"></p>
+          <button class="btn btn-outline full-width" id="nextTriviaBtn">
+            Siguiente pregunta
+          </button>
+          <p class="score-line">Puntaje: <strong id="triviaScore">0</strong></p>
+        </article>
+
+        <article class="game-card">
+          <div class="game-icon">🎁</div>
+          <h3>Regalo sorpresa</h3>
+          <p>Abre una cajita virtual y descubre un mensaje especial.</p>
+          <button class="gift-box" id="giftBtn" aria-label="Abrir regalo sorpresa">
+            🎁
+          </button>
+          <div class="game-result" id="giftResult">
+            ¡Toca el regalo para descubrir tu sorpresa!
+          </div>
+        </article>
+
+        <article class="game-card">
+          <div class="game-icon">👨‍👩‍👧‍👦</div>
+          <h3>Preguntas para compartir</h3>
+          <p>Una actividad para conversar y recordar lo importante.</p>
+          <div class="game-result" id="familyQuestion">
+            ¿Cuál fue uno de tus momentos favoritos del año?
+          </div>
+          <button class="btn btn-gold full-width" id="familyQuestionBtn">
+            Otra pregunta
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wishes-section" id="deseos">
+      <div class="section-heading">
+        <p class="eyebrow">ESCRIBE TU PRIMER DESEO DEL AÑO</p>
+        <h2>Mis deseos para <span>2027</span></h2>
+        <p>Piensa en algo bonito que quieras alcanzar y guárdalo como recuerdo.</p>
+      </div>
+
+      <form class="wish-form" id="wishForm">
+        <label for="wishName">Tu nombre</label>
+        <input id="wishName" name="wishName" type="text"
+          maxlength="60" placeholder="¿Cómo te llamas?" required>
+
+        <label for="wishText">Mi deseo para el 2027</label>
+        <textarea id="wishText" name="wishText" rows="5" maxlength="500"
+          placeholder="Este año deseo..." required></textarea>
+
+        <button class="btn btn-gold full-width" type="submit">
+          💫 Crear mi mensaje
+        </button>
+      </form>
+
+      <div class="wish-output" id="wishOutput" hidden aria-live="polite">
+        <p class="eyebrow">MI DESEO PARA EL NUEVO AÑO</p>
+        <h3 id="wishOutputTitle"></h3>
+        <p id="wishOutputText"></p>
+        <p class="wish-signature">¡Feliz Año Nuevo 2027! ✨</p>
+        <div class="output-actions">
+          <button class="btn btn-outline" id="downloadWishBtn">⬇ Guardar TXT</button>
+          <button class="btn btn-gold" id="shareWishBtn">📲 Compartir</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section greetings-section" id="saludos-dionel">
+      <div class="greeting-card">
+        <div class="greeting-decoration">✨ 🥂 🎆</div>
+        <p class="eyebrow">UN MENSAJE ESPECIAL PARA TI</p>
+        <h2>¡Feliz Año Nuevo <span>2027</span>!</h2>
+
+        <p class="greeting-text">
+          Que este nuevo año llegue cargado de salud, amor, alegría,
+          prosperidad y muchas bendiciones para ti y toda tu familia.
+          Que nunca falten los motivos para sonreír, los sueños por cumplir
+          y la esperanza para seguir adelante.
+        </p>
+
+        <p class="greeting-text">
+          Gracias por acompañarnos y ser parte de esta hermosa comunidad.
+          ¡Que el 2027 nos regale nuevas oportunidades, momentos inolvidables
+          y muchísimas alegrías!
+        </p>
+
+        <div class="signature">
+          <span>Con cariño y los mejores deseos de</span>
+          <h3>DIONEL ALFARO</h3>
+          <p>125 OFICIAL</p>
+        </div>
+
+        <p class="closing-message">
+          🎇 ¡Que sea un año extraordinario! 🎇
+        </p>
+
+        <button class="btn btn-gold" id="shareGreetingBtn">
+          💌 Compartir estos saludos
+        </button>
+      </div>
+    </section>
+
+    <section class="final-section">
+      <div class="final-stars">✦ ✧ ✦ ✧ ✦</div>
+      <h2>¡Salud por los nuevos comienzos!</h2>
+      <p>Que el 2027 nos encuentre unidos, agradecidos y llenos de esperanza.</p>
+      <button class="btn btn-gold" id="finalCelebrateBtn">
+        🎆 ¡Celebrar el 2027!
+      </button>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="footer-brand" href="#inicio">DIONEL ALFARO 125 OFICIAL</a>
+    <p>Creado para compartir alegría, esperanza y buenos deseos.</p>
+    <p>© <span id="currentYear">2026</span> · ¡Feliz Año Nuevo!</p>
+    <a href="#inicio" class="back-top">Volver al inicio ↑</a>
+  </footer>
+
+  <div class="toast-notification" id="siteToast" role="status" aria-live="polite"></div>
+</body>
+</html>
